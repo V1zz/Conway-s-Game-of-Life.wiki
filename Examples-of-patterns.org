@@ -1,0 +1,40 @@
+** *Examples of patterns*
+
+Many different types of patterns occur in the Game of Life, which are classified according to their behaviour. Common pattern types include: still lifes, which do not change from one generation to the next; oscillators, which return to their initial state after a finite number of generations; and spaceships, which translate themselves across the grid.
+
+The earliest interesting patterns in the Game of Life were discovered without the use of computers. The simplest still lifes and oscillators were discovered while tracking the fates of various small starting configurations using graph paper, blackboards, and physical game boards, such as those used in Go. During this early research, Conway discovered that the R-pentomino failed to stabilize in a small number of generations. In fact, it takes 1103 generations to stabilize, by which time it has a population of 116 and has generated six escaping gliders; these were the first spaceships ever discovered.
+
+Frequently occurring examples (in that they emerge frequently from a random starting configuration of cells) of the three aforementioned pattern types are shown below, with live cells shown in black and dead cells in white. Period refers to the number of ticks a pattern must iterate through before returning to its initial configuration.
+
+
+| *Still lifes* || *Oscillators* || *Spaceships* |
+|Block|[[https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Game_of_life_block_with_border.svg/66px-Game_of_life_block_with_border.svg.png]]|Blinker (period 2)|[[https://upload.wikimedia.org/wikipedia/commons/9/95/Game_of_life_blinker.gif]]|Glider|[[https://upload.wikimedia.org/wikipedia/commons/f/f2/Game_of_life_animated_glider.gif]]|
+|Bee-hive|[[https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Game_of_life_beehive.svg/98px-Game_of_life_beehive.svg.png]]|Toad (period 2)|[[https://upload.wikimedia.org/wikipedia/commons/1/12/Game_of_life_toad.gif]]|Light-weight spaceship|[[https://upload.wikimedia.org/wikipedia/commons/3/37/Game_of_life_animated_LWSS.gif]]|
+|Loaf|[[https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Game_of_life_loaf.svg/98px-Game_of_life_loaf.svg.png]]|Beacon (period 2)|[[https://upload.wikimedia.org/wikipedia/commons/1/1c/Game_of_life_beacon.gif]]|Middle-weight spaceship|[[https://upload.wikimedia.org/wikipedia/commons/4/4e/Animated_Mwss.gif]]|
+|Boat|[[https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Game_of_life_boat.svg/82px-Game_of_life_boat.svg.png]]|Pulsar (period 3)|[[https://upload.wikimedia.org/wikipedia/commons/0/07/Game_of_life_pulsar.gif]]|Heavy-weight spaceship|[[https://upload.wikimedia.org/wikipedia/commons/4/4f/Animated_Hwss.gif]]|
+|Tub|[[https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Game_of_life_flower.svg/82px-Game_of_life_flower.svg.png]]|Penta-decathlon (period 15)|[[https://upload.wikimedia.org/wikipedia/commons/f/fb/I-Column.gif]]|
+
+The pulsar is the most common period-3 oscillator. The great majority of naturally occurring oscillators have a period of 2, like the blinker and the toad, but oscillators of all periods are known to exist, and oscillators of periods 4, 8, 14, 15, 30, and a few others have been seen to arise from random initial conditions. Patterns which evolve for long periods before stabilizing are called Methuselahs, the first-discovered of which was the R-pentomino. Diehard is a pattern that eventually disappears, rather than stabilizing, after 130 generations, which is conjectured to be maximal for starting patterns with seven or fewer cells. Acorn takes 5,206 generations to generate 633 cells, including 13 escaped gliders.
+
+| _R-pentomino_ | _Diehard_ | _Acorn_ |
+|---+--+---|
+|[[https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Game_of_life_fpento.svg/82px-Game_of_life_fpento.svg.png]]|[[https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Game_of_life_diehard.svg/162px-Game_of_life_diehard.svg.png]]|[[https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Game_of_life_acorn.svg/146px-Game_of_life_acorn.svg.png]]|
+
+Conway originally conjectured that no pattern can grow indefinitely—i.e. that for any initial configuration with a finite number of living cells, the population cannot grow beyond some finite upper limit. In the game's original appearance in "Mathematical Games", Conway offered a prize of fifty dollars (equivalent to $380 in 2022) to the first person who could prove or disprove the conjecture before the end of 1970. The prize was won in November by a team from the Massachusetts Institute of Technology, led by Bill Gosper; the "Gosper glider gun" produces its first glider on the 15th generation, and another glider every 30th generation from then on. For many years, this glider gun was the smallest one known. In 2015, a gun called the "Simkin glider gun", which releases a glider every 120th generation, was discovered that has fewer live cells but which is spread out across a larger bounding box at its extremities.
+
+|[[https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Game_of_life_glider_gun.svg/500px-Game_of_life_glider_gun.svg.png]]|
+|---|
+| /Gosper glider gun/ |
+
+
+|[[https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Game_of_life_Simkin_glider_gun.svg/500px-Game_of_life_Simkin_glider_gun.svg.png]]|
+|---|
+| /Simkin glider gun/ |
+
+
+Smaller patterns were later found that also exhibit infinite growth. All three of the patterns shown below grow indefinitely. The first two create a single block-laying switch engine: a configuration that leaves behind two-by-two still life blocks as it translates itself across the game's universe. The third configuration creates two such patterns. The first has only ten live cells, which has been proven to be minimal. The second fits in a five-by-five square, and the third is only one cell high.
+
+|[[https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Game_of_life_infinite1.svg/162px-Game_of_life_infinite1.svg.png]]|[[https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Game_of_life_infinite2.svg/114px-Game_of_life_infinite2.svg.png]]|
+
+
+|[[https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Game_of_life_infinite3.svg/658px-Game_of_life_infinite3.svg.png]]|
