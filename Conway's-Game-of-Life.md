@@ -37,19 +37,3 @@ Since its publication, the Game of Life has attracted much interest because of t
 The popularity of the Game of Life was helped by its coming into being at the same time as increasingly inexpensive computer access. The game could be run for hours on these machines, which would otherwise have remained unused at night. In this respect, it foreshadowed the later popularity of computer-generated [fractals](https://en.wikipedia.org/wiki/Fractal). For many, the Game of Life was simply a programming challenge: a fun way to use otherwise wasted [CPU](https://en.wikipedia.org/wiki/Central_processing_unit) cycles. For some, however, the Game of Life had more philosophical connotations. It developed a cult following through the 1970s and beyond; current developments have gone so far as to create theoretic emulations of computer systems within the confines of a Game of Life board.[[20]](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life#cite_note-21)[[21]](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life#cite_note-22)
 
 ***
-
-### Examples of patterns
-
-
-
-* _**Still lifes**_
-
-> [Block](https://en.wikipedia.org/wiki/File:Game_of_life_block_with_border.svg)
-> 
-> ![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Game_of_life_block_with_border.svg/66px-Game_of_life_block_with_border.svg.png)
-> 
-> [Bee-hives](https://en.wikipedia.org/wiki/File:Game_of_life_beehive.svg)
-> 
-> ![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Game_of_life_beehive.svg/98px-Game_of_life_beehive.svg.png)
-> 
-> 
